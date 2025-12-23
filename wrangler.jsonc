@@ -1,0 +1,17 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "cf-turso-repro",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-10-05",
+	"compatibility_flags": ["nodejs_compat"],
+	"dev": {
+		"port": 8787
+	},
+	// Set TURSO_URL and TURSO_TOKEN in .dev.vars for local dev
+	// or via `wrangler secret put` for production
+	"observability": {
+		"enabled": true
+	},
+	"workers_dev": true,
+	"preview_urls": true
+}
